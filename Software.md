@@ -1,7 +1,7 @@
 # Software
 
 ## Overview
-Our goal is to implement a real-time software controller to simulate an Insulin Pump.  The project will be written in C, using many pre-defined ARM/LPC17xx libraries as a starting point.
+Our goal is to implement a real-time software controller to simulate an insulin pump.  The project will be written in C, using many pre-defined LPC17xx libraries as a starting point.
 
 #### Primary Goals
 * Interface MCB Development Board with Linear Actuator using GPIO
@@ -17,7 +17,7 @@ Our goal is to implement a real-time software controller to simulate an Insulin 
 #### LPC17xx Specifics 
 * [[GPIO]]
 * [[Timers]]
-* [[Imports]]
+* [[Includes]]
 
 #### Software Specifics
 * [[Coding Guidelines]]
