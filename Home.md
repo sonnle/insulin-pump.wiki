@@ -1,5 +1,5 @@
 # Welcome Page!
-Our goal is to implement real-time software controller to simulate an insulin pump.  The project will be written in C, using many of the pre-defined LPC17XX libraries as a starting point.
+Our overall goal was to develop a fully functional insulin pump. The pump should be able to administer different dosages at specific times. It will also be able to track of information regarding insulin and glucose levels, and trigger appropriate warnings. More information on the software or hardware specifics can be found [here](#software).
 
 Insert Picture of Insulin Pump Here
 
@@ -12,17 +12,9 @@ Son Le - Software and Hardware
 
 Sudarshan Srinivasan - Advisor
 
-### Primary Goals:
-* Interface MCB Development Board with Linear Actuator using GPIO
-* Interface Linear Actuator with Syringe
-* Implement Functional Basal Dose (*Continuous Dose Over Time*)
-* Implement Functional Bolus Dose (*One Time User-Initiated Dose*)
-* Implement Security Features that apply as specified in [Security Requirements](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3262707/)
-
-### Secondary Goals:
-* Interface MCB1700 with Continuous Glucose Monitor using GPIO
-* Implement Security Features that apply to the additional features
+Insert Group Picture Here
 
 #### For first time set-up, refer to the set-up page [here](./Set-Up).
+<a name="software"/>
 #### To view software aspects of the project, refer to the software page [here](./Software).
 #### To view hardware aspects of the project, refer to the hardware page [here](./Hardware).
