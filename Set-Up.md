@@ -4,5 +4,5 @@
 * Syringe - Used as the holder for the insulin that the Linear Actuator will push
 
 ### Software:
-* [Keil uVision 5](https://github.com/sonnle/srdesign/wiki/Keil-uVision-Set-Up) - IDE used for software development, click for set-up guide
+* [Keil uVision 5](./Keil-uVision-Set-Up) - IDE used for software development, click for set-up guide
 * Git - VCS/SCM used to track and review development
