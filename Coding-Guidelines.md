@@ -21,6 +21,7 @@
   * Ex. for a pointer to a Bolus Dose stack pointer
     * pBolusDoseStack
 * Every global variable will be named with a lowercase ‘g’ as the first letter
+  * Ex. gStepperMotor_GlobalPosition
 
 ## Commenting Convention
 #### [Doxygen Comments](https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html)
