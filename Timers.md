@@ -1,4 +1,3 @@
-# Timers
 ## Registers
 #### LPC_SC
 | Register      | Name                          | Description                                |
