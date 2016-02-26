@@ -5,4 +5,4 @@
 
 ### Software:
 * [Keil uVision 5](./Keil-uVision-Set-Up) - IDE used for software development, click for set-up guide
-* Git - VCS/SCM used to track and review development
+* [[Git and GitHub]] - VCS/SCM used to track and review development
