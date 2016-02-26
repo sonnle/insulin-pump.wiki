@@ -12,7 +12,7 @@
 
 #### Functions
 * Every function will be formulated like:
-  * (file name_(function name))
+  * (file name)_(function name)
     * Ex. StepperMotor_StepForward()
 * The first letter of each word will be capitalized
 
