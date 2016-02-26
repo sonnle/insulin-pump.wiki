@@ -1,5 +1,3 @@
-# Coding Guidelines
-
 ## Naming Convention
 #### Files
 * Capitalize the first letter of every word
