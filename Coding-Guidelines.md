@@ -11,14 +11,14 @@
     * Ex. StepperMotor.c will contain definitions for all prototypes in StepperMotor.c
 
 #### Functions
-* every function will be formulated like:
-  * (file name_(function name)
+* Every function will be formulated like:
+  * (file name_(function name))
     * Ex. StepperMotor_StepForward()
 * The first letter of each word will be capitalized
 
 #### Variables
 * Every pointer variable will be named with a lowercase ‘p’ as the first letter
-  * Ex. for a pointer to a Bolus Dose stack pointer
+  * Ex. for a pointer to a Bolus Dose stack array
     * pBolusDoseStack
 * Every global variable will be named with a lowercase ‘g’ as the first letter
   * Ex. gStepperMotor_GlobalPosition
