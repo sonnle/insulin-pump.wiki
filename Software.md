@@ -1,5 +1,3 @@
-# Software
-
 ## Overview
 Our goal is to implement a real-time software controller to simulate an insulin pump.  The project will be written in C, using many pre-defined LPC17xx libraries as a starting point.
 
