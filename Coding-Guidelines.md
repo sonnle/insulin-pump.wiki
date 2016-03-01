@@ -11,18 +11,18 @@
 #### Functions
 * Every function will be formulated like:
   * (file name)_(function name)
-    * Ex. StepperMotor_StepForward()
+    * Ex. `StepperMotor_StepForward()`
 * The first letter of each word will be capitalized
 
 #### Variables
 * Every pointer variable will be named with a lowercase ‘p’ as the first letter
   * Ex. for a pointer to a Bolus Dose stack array
-    * pBolusDoseStack
+    * `pBolusDoseStack`
 * Every global variable will be named with a lowercase ‘g’ as the first letter
-  * Ex. gStepperMotor_GlobalPosition
+  * Ex. `gStepperMotor_GlobalPosition`
 
 ## Commenting Convention
 #### [Doxygen Comments](https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html)
 #### Non-API Comments
 * Do not let single line comments exceed code boundaries
-* Include an extra space before starting comments after the “/” or “//”
+* Include an extra space before starting comments after the “/*” or “//”
