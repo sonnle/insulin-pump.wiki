@@ -1,3 +1,24 @@
+#### Define
+
+#### Enum
+```c
+typedef enum {None_Status, Basal_Status, Bolus_Status, Backward_Status, Wait_Status} STATUS;
+```
+* Used to represent the type of actuation occuring
+<br>
+<br>
+```c
+typedef enum {None_State, Administration_State, Empty_State, Full_State} STATE;
+```
+* Used to represent the state of the insulin pump
+<br>
+<br>
+```c
+typedef enum {None_Remaining, Basal_Remaining, Bolus_Remaining} REMAINING;
+```
+* Used to indicate whether or not there is remaining insulin in the syringe
+<br>
+<br>
 #### Functions
 Control contains the main and various functions of the project.
 
