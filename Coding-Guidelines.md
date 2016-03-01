@@ -25,4 +25,4 @@
 #### [Doxygen Comments](https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html)
 #### Non-API Comments
 * Do not let single line comments exceed code boundaries
-* Include an extra space before starting comments after the “/*” or “//”
+* Include an extra space before starting comments after the “/” or “//”
