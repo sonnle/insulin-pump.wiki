@@ -1,4 +1,4 @@
-## Functions
+#### Functions
 Control contains the main function of the project as well as other functions that are called.
 
 ```c
