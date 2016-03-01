@@ -19,6 +19,7 @@ typedef enum {None_Remaining, Basal_Remaining, Bolus_Remaining} REMAINING;
 * Used to indicate whether or not there is remaining insulin in the syringe
 <br>
 <br>
+
 #### Functions
 Control contains the main and various functions of the project.
 
