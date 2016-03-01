@@ -1,5 +1,5 @@
 #### Functions
-Control contains the main function of the project as well as other functions that are called.
+Control contains the main and various function of the project.
 
 ```c
 int main(void);
