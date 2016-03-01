@@ -19,3 +19,22 @@
 | CR0-1         | Capture Register 0-1          | CR is loaded with the value of TC when there is an event on the CAPn.n input |
 | EMR           | External Match Register       | External Match Register. The EMR controls the external match pins MATn.0-3
 | CTCR          | Count Control Register        | The CTCR selects between Timer and Counter mode, and in Counter mode selects the signal and edge(s) for counting |
+
+#### Interrupt Handlers
+```C
+NVIC_EnableIRQ(TimerN_IRQn); // Enables IRQ for TimerN
+TIMERN_IRQHandler(void)
+{
+    // Service routine for TimerN IRQ, insert what to do here
+} 
+```
+
+#### Sample Timer0 Set-Up
+```C
+LPC_SC->PCONP |= 1 << 1; // Power up Timer0
+LPC_SC->PCLKSEL0 |= 1 << 2; // Timer0 PCLK = CCLK
+LPC_TIM0->PR = 1 << 2; // Every 4 PCLK cycles, TC is incremented
+LPC_TIM0->MR0 = 1 << 8; // When TC = 256 match on MR0
+LPC_TIM0->MCR |= 3 << 0; // Interrupt and Reset on match on MR0
+NVIC_EnableIRQ(TIMER0_IRQn);
+```
