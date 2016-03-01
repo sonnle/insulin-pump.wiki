@@ -1,3 +1,10 @@
+## Table of Contents
+#### [Registers](#register)
+#### [Interrupt Handlers](#interrupt)
+#### [Sample Timer0 Set-Up](#sample)
+
+
+<a name="register"/>
 ## Registers
 #### LPC_SC
 | Register      | Name                          | Description                                |
@@ -20,7 +27,8 @@
 | EMR           | External Match Register       | External Match Register. The EMR controls the external match pins MATn.0-3
 | CTCR          | Count Control Register        | The CTCR selects between Timer and Counter mode, and in Counter mode selects the signal and edge(s) for counting |
 
-#### Interrupt Handlers
+<a name="interrupt"/>
+## Interrupt Handlers
 ```C
 NVIC_EnableIRQ(TimerN_IRQn); // Enables IRQ for TimerN
 TIMERN_IRQHandler(void)
@@ -28,8 +36,8 @@ TIMERN_IRQHandler(void)
     // Service routine for TimerN IRQ, insert what to do here
 } 
 ```
-
-#### Sample Timer0 Set-Up
+<a name="sample"/>
+## Sample Timer0 Set-Up
 ```C
 LPC_SC->PCONP |= 1 << 1; // Power up Timer0
 LPC_SC->PCLKSEL0 |= 1 << 2; // Timer0 PCLK = CCLK
