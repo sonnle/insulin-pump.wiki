@@ -8,8 +8,8 @@
  * [[Timers]]
  * [[Includes]]
 * Software Specifics
- * 
- * 
- * 
+ * Coding Guidelines
+ * State Machine
+ * Components
 
 #####[[Hardware]]<br>
