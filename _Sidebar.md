@@ -1,1 +1,3 @@
 [[Home]]
+[[Software]]
+[[Hardware]]
