@@ -1,6 +1,6 @@
-####[[Home]]<br>
-####[[Set-Up]]<br>
+#####[[Home]]<br>
+#####[[Set-Up]]<br>
 * [[Keil uVision]]<br>
 
-####[[Software]]<br>
-####[[Hardware]]<br>
+#####[[Software]]<br>
+#####[[Hardware]]<br>
