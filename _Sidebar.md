@@ -4,7 +4,9 @@
 
 #####[[Software]]<br>
 * LPC17xx Specifics
-** [[GPIO]]
-** [[Timers]]
-** [[Includes]]
+ * [[GPIO]]
+ * [[Timers]]
+ * [[Includes]]
+* LPC17xx Specifics
+
 #####[[Hardware]]<br>
