@@ -12,5 +12,12 @@
  * [[Coding Guidelines]]
  * [[State Machine]]
  * [[Components]]
+    + [[Control]]
+    + [[Stepper Motor]]
+    + [[Basal]]
+    + [[Bolus]]
+    + [[Glucometer]]
+    + [[LCD]]
+    + [[Warnings]]
 
 #####[[Hardware]]<br>
