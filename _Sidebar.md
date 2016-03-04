@@ -1,8 +1,9 @@
-#####[[Home]]<br>
-#####[[Set-Up]]<br>
-* [[Keil uVision Set-Up]]<br>
+#####[[Home]]
+#####[[Set-Up]]
+* [[Keil uVision Set-Up]]
+* [[Git and Github]]
 
-#####[[Software]]<br>
+#####[[Software]]
 * LPC17xx Specifics
  * [[GPIO]]
  * [[Timers]]
