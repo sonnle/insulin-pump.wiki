@@ -8,7 +8,7 @@
  * [[GPIO]]
  * [[Timers]]
  * [[Includes]]
-* Software Specifics
+* Project Specifics
  * [[Coding Guidelines]]
  * [[State Machine]]
  * [[Components]]
