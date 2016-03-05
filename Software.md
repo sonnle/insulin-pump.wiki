@@ -17,7 +17,7 @@ Our goal is to implement a real-time software controller to simulate an insulin 
 * [[Timers]]
 * [[Includes]]
 
-#### Software Specifics
+#### Project Specifics
 * [[Coding Guidelines]]
 * [[State Machine]]
 * [[Components]]
