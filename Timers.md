@@ -31,7 +31,7 @@
 ## Interrupt Handlers
 ```C
 NVIC_EnableIRQ(TimerN_IRQn); // Enables IRQ for TimerN
-TIMERN_IRQHandler(void)
+void TIMERN_IRQHandler(void)
 {
     // Service routine for TimerN IRQ, insert what to do here
 } 
